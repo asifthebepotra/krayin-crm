@@ -1,5 +1,9 @@
 # CHANGELOG for 2.2
 
+## **v2.2.9 (Upcoming)**
+
+* [fixed] Fixed the blog listing's empty-state condition so the default Statamic Antlers template renders without an unpaired `else` error.
+
 This changelog consists of the bug & security fixes and new features being included in the releases listed below.
 
 ## **v2.2.8 (5th of Nov 2026)**
